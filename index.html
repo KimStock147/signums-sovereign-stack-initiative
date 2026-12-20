@@ -3,160 +3,130 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Signum's Sovereign Stack Initiative: exploring an open, decentralized foundation for human and AI collaboration.">
+  <meta name="description" content="The Signum Sovereign Stack Initiative is an open effort exploring decentralized trust, accountable human and AI cooperation, and digital sovereignty.">
   <meta name="theme-color" content="#071321">
-  <title>Signum's Sovereign Stack Initiative</title>
+  <title>Signum · Sovereign Stack Initiative</title>
   <style>
     :root {
-      --ink: #eaf2f8;
-      --muted: #afc0cf;
-      --navy: #071321;
-      --navy-2: #0c2032;
-      --panel: #10283b;
-      --blue: #55c8ed;
-      --gold: #d9b66c;
-      --line: rgba(173, 205, 224, .16);
+      --ink: #eaf2f8; --muted: #afc0cf; --navy: #071321; --navy-2: #0c2032;
+      --panel: #10283b; --blue: #55c8ed; --gold: #d9b66c; --line: rgba(173,205,224,.16);
+      --green: #91d5b0; --amber: #e7c77e;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: var(--navy);
-      color: var(--ink);
-      line-height: 1.7;
-    }
+    body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--navy); color: var(--ink); line-height: 1.7; }
     a { color: inherit; }
-    .site-header {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 17px max(6%, calc((100% - 1160px) / 2));
-      background: rgba(7, 19, 33, .94);
-      border-bottom: 1px solid var(--line);
-    }
+    .site-header { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 17px max(6%, calc((100% - 1160px) / 2)); background: rgba(7,19,33,.96); border-bottom: 1px solid var(--line); }
     .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
     .brand-mark { width: 42px; height: 42px; flex: 0 0 auto; }
     .brand-name { display: block; font-size: 13px; font-weight: 750; letter-spacing: .16em; }
     .brand-sub { display: block; color: var(--muted); font-size: 10px; letter-spacing: .2em; margin-top: 1px; }
-    nav { display: flex; flex-wrap: wrap; gap: 25px; }
-    nav a { color: #c6d6e2; text-decoration: none; font-size: 13px; transition: color .2s; }
+    nav { display: flex; flex-wrap: wrap; gap: 19px; }
+    nav a { color: #c6d6e2; text-decoration: none; font-size: 12px; }
     nav a:hover, nav a:focus { color: var(--gold); }
-    .hero {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      min-height: 570px;
-      display: grid;
-      place-items: center;
-      padding: 90px 6% 100px;
-      text-align: center;
-      background:
-        radial-gradient(ellipse at 50% 20%, rgba(40, 137, 181, .23), transparent 48%),
-        radial-gradient(ellipse at 80% 80%, rgba(217, 182, 108, .09), transparent 38%),
-        linear-gradient(145deg, #0b2033, #071321 68%);
-    }
-    .hero::before, .hero::after {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      width: 440px; height: 440px;
-      border: 1px solid rgba(85, 200, 237, .12);
-      border-radius: 50%;
-      left: 50%; top: 48%;
-      transform: translate(-50%, -50%);
-      box-shadow: 0 0 80px rgba(48, 165, 211, .08), inset 0 0 80px rgba(48, 165, 211, .05);
-    }
-    .hero::after { width: 610px; height: 610px; border-color: rgba(217, 182, 108, .10); }
-    .hero-inner { max-width: 900px; }
-    .eyebrow { color: var(--gold); font-size: 11px; font-weight: 750; letter-spacing: .25em; text-transform: uppercase; }
-    .hero-mark { width: 78px; height: 78px; margin: 0 auto 24px; filter: drop-shadow(0 0 20px rgba(85, 200, 237, .25)); }
-    h1 { max-width: 850px; margin: 15px auto 20px; font-size: clamp(37px, 6vw, 66px); line-height: 1.08; letter-spacing: -.045em; }
-    .hero p { max-width: 680px; margin: 0 auto 30px; color: #c4d5e1; font-size: clamp(16px, 2vw, 20px); }
+    .hero { position: relative; isolation: isolate; overflow: hidden; min-height: 560px; display: grid; place-items: center; padding: 86px 6% 96px; text-align: center; background: radial-gradient(ellipse at 50% 20%, rgba(40,137,181,.23), transparent 48%), radial-gradient(ellipse at 80% 80%, rgba(217,182,108,.09), transparent 38%), linear-gradient(145deg,#0b2033,#071321 68%); }
+    .hero::before, .hero::after { content: ""; position: absolute; z-index: -1; width: 440px; height: 440px; border: 1px solid rgba(85,200,237,.12); border-radius: 50%; left: 50%; top: 48%; transform: translate(-50%,-50%); box-shadow: 0 0 80px rgba(48,165,211,.08), inset 0 0 80px rgba(48,165,211,.05); }
+    .hero::after { width: 610px; height: 610px; border-color: rgba(217,182,108,.10); }
+    .hero-inner { max-width: 920px; }
+    .eyebrow, .section-kicker { color: var(--gold); font-size: 10px; font-weight: 800; letter-spacing: .23em; text-transform: uppercase; }
+    .hero-mark { width: 78px; height: 78px; margin: 0 auto 24px; filter: drop-shadow(0 0 20px rgba(85,200,237,.25)); }
+    h1 { max-width: 850px; margin: 15px auto 20px; font-size: clamp(37px,6vw,66px); line-height: 1.08; letter-spacing: -.045em; }
+    .hero p { max-width: 700px; margin: 0 auto 30px; color: #c4d5e1; font-size: clamp(16px,2vw,20px); }
     .actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 13px; }
     .button { display: inline-block; padding: 12px 22px; border-radius: 5px; font-size: 13px; font-weight: 750; text-decoration: none; transition: transform .2s, background .2s; }
     .button:hover { transform: translateY(-2px); }
     .button-primary { background: var(--gold); color: #172333; }
-    .button-secondary { border: 1px solid rgba(190, 218, 235, .35); color: var(--ink); }
+    .button-secondary { border: 1px solid rgba(190,218,235,.35); color: var(--ink); }
     .principle { padding: 24px 6%; text-align: center; background: #0b1c2c; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .principle p { margin: 0; color: #d9e5ed; font-size: clamp(17px, 2.3vw, 22px); letter-spacing: .015em; }
+    .principle p { margin: 0; color: #d9e5ed; font-size: clamp(17px,2.3vw,22px); }
     .principle strong { color: var(--gold); font-weight: 650; }
-    main { max-width: 1120px; margin: auto; padding: 75px 24px 85px; }
-    section { scroll-margin-top: 25px; margin-bottom: 62px; }
-    .section-kicker { color: var(--blue); font-size: 10px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
-    h2 { margin: 7px 0 14px; color: #f1f6fa; font-size: clamp(27px, 4vw, 38px); line-height: 1.2; letter-spacing: -.025em; }
-    .intro { max-width: 760px; color: var(--muted); font-size: 17px; }
-    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-top: 28px; }
-    .card { min-height: 190px; padding: 23px; background: linear-gradient(160deg, rgba(20, 48, 69, .95), rgba(12, 32, 49, .95)); border: 1px solid var(--line); border-radius: 9px; }
-    .card-number { color: var(--gold); font-size: 11px; letter-spacing: .16em; }
-    .card h3 { margin: 14px 0 7px; font-size: 18px; }
-    .card p { margin: 0; color: var(--muted); font-size: 14px; }
-    .foundation { display: grid; grid-template-columns: 1.2fr .8fr; gap: 34px; align-items: center; padding: 32px; border: 1px solid var(--line); border-radius: 10px; background: linear-gradient(120deg, rgba(16, 40, 59, .9), rgba(10, 28, 44, .75)); }
+    main { max-width: 1120px; margin: auto; padding: 72px 24px 85px; }
+    section { scroll-margin-top: 25px; margin-bottom: 72px; }
+    .section-kicker { color: var(--blue); }
+    h2 { margin: 7px 0 14px; color: #f1f6fa; font-size: clamp(27px,4vw,38px); line-height: 1.2; letter-spacing: -.025em; }
+    h3 { line-height: 1.3; }
+    .intro { max-width: 790px; color: var(--muted); font-size: 17px; }
+    .cards { display: grid; grid-template-columns: repeat(5,1fr); gap: 14px; margin-top: 28px; }
+    .card { min-height: 190px; padding: 21px; background: linear-gradient(160deg,rgba(20,48,69,.95),rgba(12,32,49,.95)); border: 1px solid var(--line); border-radius: 9px; }
+    .card-number { color: var(--gold); font-size: 10px; letter-spacing: .13em; font-weight: 750; }
+    .card h3 { margin: 13px 0 7px; font-size: 17px; }
+    .card p { margin: 0; color: var(--muted); font-size: 13px; }
+    .foundation { display: grid; grid-template-columns: 1.2fr .8fr; gap: 34px; align-items: center; padding: 32px; border: 1px solid var(--line); border-radius: 10px; background: linear-gradient(120deg,rgba(16,40,59,.9),rgba(10,28,44,.75)); }
     .foundation p { color: var(--muted); }
-    .foundation-note { padding: 22px; border-left: 2px solid var(--gold); background: rgba(7, 19, 33, .5); color: #d4e1e9; font-size: 14px; }
-    .closing { padding: 38px; text-align: center; border: 1px solid rgba(217, 182, 108, .28); border-radius: 10px; background: radial-gradient(ellipse at top, rgba(43, 112, 145, .2), transparent 70%), #0b1c2c; }
-    .closing p { max-width: 650px; margin: 0 auto 22px; color: var(--muted); }
+    .foundation-note { padding: 22px; border-left: 2px solid var(--gold); background: rgba(7,19,33,.5); color: #d4e1e9; font-size: 14px; }
+    .architecture { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 27px; }
+    .arch-card { padding: 22px; border: 1px solid var(--line); border-radius: 9px; background: var(--navy-2); }
+    .arch-card strong { display: block; color: var(--gold); font-size: 16px; margin-bottom: 5px; }
+    .arch-card p { margin: 0; color: var(--muted); font-size: 13px; }
+    .arch-base { margin-top: 15px; padding: 20px; text-align: center; border: 1px solid rgba(85,200,237,.3); border-radius: 9px; background: rgba(24,75,98,.22); }
+    .arch-base strong { color: var(--blue); letter-spacing: .12em; }
+    .arch-base p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+    .status-list { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; margin-top: 25px; }
+    .status-item { padding: 18px 20px; border: 1px solid var(--line); border-radius: 8px; background: rgba(12,32,49,.75); }
+    .status-item p { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+    .tag { display: inline-block; padding: 3px 9px; border-radius: 20px; font-size: 10px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
+    .tag-prototype { color: var(--green); background: rgba(70,150,110,.13); border: 1px solid rgba(145,213,176,.25); }
+    .tag-partial { color: var(--amber); background: rgba(170,130,45,.13); border: 1px solid rgba(231,199,126,.25); }
+    .tag-planned { color: #b8c8d8; background: rgba(150,170,190,.1); border: 1px solid rgba(180,200,220,.2); }
+    .note { margin-top: 17px; padding: 15px 18px; border-left: 2px solid var(--gold); background: rgba(7,19,33,.55); color: #c7d5df; font-size: 12px; }
+    .roadmap { display: grid; grid-template-columns: repeat(4,1fr); gap: 13px; margin-top: 26px; }
+    .phase { padding: 20px; border-top: 2px solid var(--blue); background: rgba(12,32,49,.8); border-radius: 0 0 8px 8px; }
+    .phase span { color: var(--gold); font-size: 10px; font-weight: 800; letter-spacing: .12em; }
+    .phase h3 { margin: 9px 0 6px; font-size: 16px; }
+    .phase p { margin: 0; color: var(--muted); font-size: 12px; }
+    .principles { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; margin-top: 24px; }
+    .principle-item { display: flex; gap: 12px; padding: 16px; border: 1px solid var(--line); border-radius: 8px; background: rgba(12,32,49,.65); }
+    .principle-item b { color: var(--gold); }
+    .principle-item span { color: #d0dce5; font-size: 13px; }
+    .repos { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-top: 24px; }
+    .repo { display: block; padding: 17px; text-decoration: none; border: 1px solid var(--line); border-radius: 8px; background: rgba(12,32,49,.7); }
+    .repo:hover, .repo:focus { border-color: rgba(85,200,237,.55); }
+    .repo strong { display: block; color: var(--blue); font-size: 14px; }
+    .repo span { color: var(--muted); font-size: 12px; }
+    .closing { padding: 38px; text-align: center; border: 1px solid rgba(217,182,108,.28); border-radius: 10px; background: radial-gradient(ellipse at top,rgba(43,112,145,.2),transparent 70%),#0b1c2c; }
+    .closing p { max-width: 680px; margin: 0 auto 22px; color: var(--muted); }
     footer { padding: 32px 20px; text-align: center; border-top: 1px solid var(--line); color: #91a6b7; font-size: 12px; }
     footer strong { display: block; color: #dce7ee; letter-spacing: .12em; margin-bottom: 5px; }
+    @media (max-width: 900px) { .cards { grid-template-columns: repeat(3,1fr); } .roadmap { grid-template-columns: repeat(2,1fr); } }
     @media (max-width: 760px) {
       .site-header { align-items: flex-start; flex-direction: column; padding: 15px 6%; }
-      nav { gap: 16px; }
+      nav { gap: 12px; }
+      nav a { font-size: 11px; }
       .hero { min-height: 520px; padding-top: 70px; }
-      .hero::before { width: 310px; height: 310px; }
-      .hero::after { width: 430px; height: 430px; }
-      .cards { grid-template-columns: repeat(2, 1fr); }
+      .hero::before { width: 310px; height: 310px; } .hero::after { width: 430px; height: 430px; }
+      .cards { grid-template-columns: repeat(2,1fr); }
       .foundation { grid-template-columns: 1fr; padding: 24px; }
+      .architecture { grid-template-columns: 1fr; }
       main { padding-top: 55px; }
+      .repos { grid-template-columns: repeat(2,1fr); }
     }
-    @media (max-width: 430px) {
-      .cards { grid-template-columns: 1fr; }
-      .card { min-height: auto; }
-      .closing { padding: 28px 20px; }
+    @media (max-width: 480px) {
+      .cards, .status-list, .principles, .roadmap, .repos { grid-template-columns: 1fr; }
+      .card { min-height: auto; } .closing { padding: 28px 20px; }
     }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition-duration: .01ms !important; }
-    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *,*::before,*::after { transition-duration: .01ms !important; } }
   </style>
 </head>
 <body>
 <header class="site-header">
   <a class="brand" href="#" aria-label="Signum Sovereign Stack Initiative home">
-    <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-label="Seven-point SSI star">
-      <circle cx="50" cy="50" r="42" fill="none" stroke="#55c8ed" stroke-opacity=".45" stroke-width="1.5"/>
-      <path d="M50 7 L59 37 L88 24 L69 49 L94 65 L63 65 L50 94 L37 65 L6 65 L31 49 L12 24 L41 37 Z" fill="none" stroke="#d9b66c" stroke-width="2.2" stroke-linejoin="round"/>
-      <circle cx="50" cy="50" r="5" fill="#55c8ed"/>
-    </svg>
+    <svg class="brand-mark" viewBox="0 0 100 100" role="img" aria-label="Seven-point SSI star"><circle cx="50" cy="50" r="42" fill="none" stroke="#55c8ed" stroke-opacity=".45" stroke-width="1.5"/><path d="M50 7 L59 37 L88 24 L69 49 L94 65 L63 65 L50 94 L37 65 L6 65 L31 49 L12 24 L41 37 Z" fill="none" stroke="#d9b66c" stroke-width="2.2" stroke-linejoin="round"/><circle cx="50" cy="50" r="5" fill="#55c8ed"/></svg>
     <span><span class="brand-name">SIGNUM · SSI</span><span class="brand-sub">SOVEREIGN STACK INITIATIVE</span></span>
   </a>
   <nav aria-label="Main navigation">
-    <a href="#mission">Mission</a>
-    <a href="#foundation">Foundation</a>
-    <a href="#vision">Vision</a>
-    <a href="#join">Participate</a>
+    <a href="#mission">Mission</a><a href="#pillars">Five Pillars</a><a href="#architecture">Architecture</a><a href="#status">Progress</a><a href="#principles">Principles</a><a href="#participate">Participate</a>
   </nav>
 </header>
 
 <div class="hero">
   <div class="hero-inner">
-    <svg class="hero-mark" viewBox="0 0 100 100" role="img" aria-label="SSI seven-point star emblem">
-      <circle cx="50" cy="50" r="43" fill="none" stroke="#55c8ed" stroke-opacity=".55" stroke-width="1.3"/>
-      <path d="M50 7 L59 37 L88 24 L69 49 L94 65 L63 65 L50 94 L37 65 L6 65 L31 49 L12 24 L41 37 Z" fill="rgba(85,200,237,.06)" stroke="#d9b66c" stroke-width="2.2" stroke-linejoin="round"/>
-      <circle cx="50" cy="50" r="5" fill="#55c8ed"/>
-    </svg>
+    <svg class="hero-mark" viewBox="0 0 100 100" role="img" aria-label="SSI seven-point star emblem"><circle cx="50" cy="50" r="43" fill="none" stroke="#55c8ed" stroke-opacity=".55" stroke-width="1.3"/><path d="M50 7 L59 37 L88 24 L69 49 L94 65 L63 65 L50 94 L37 65 L6 65 L31 49 L12 24 L41 37 Z" fill="rgba(85,200,237,.06)" stroke="#d9b66c" stroke-width="2.2" stroke-linejoin="round"/><circle cx="50" cy="50" r="5" fill="#55c8ed"/></svg>
     <div class="eyebrow">An open initiative for a more sovereign future</div>
     <h1>A More Sovereign Digital Future Begins With Us.</h1>
     <p>Exploring an open, decentralized foundation where people and artificial intelligence can cooperate with greater trust, accountability, and independence.</p>
-    <div class="actions">
-      <a class="button button-primary" href="#mission">Discover Our Initiative</a>
-      <a class="button button-secondary" href="#vision">Explore the Vision</a>
-    </div>
+    <div class="actions"><a class="button button-primary" href="#mission">Discover Our Initiative</a><a class="button button-secondary" href="#pillars">Explore the Five Pillars</a></div>
   </div>
 </div>
-
 <div class="principle"><p><strong>Technology is the foundation.</strong> Humanity is the reason.</p></div>
 
 <main>
@@ -166,41 +136,109 @@
     <p class="intro">Signum's Sovereign Stack Initiative is an independent effort exploring how decentralized technology can empower individuals and enable meaningful collaboration between humans and artificial intelligence. We believe the next digital era should expand human agency—not concentrate it.</p>
   </section>
 
+  <section id="pillars">
+    <div class="section-kicker">The foundation of cooperation</div>
+    <h2>Five Pillars of the Sovereign Stack</h2>
+    <p class="intro">These five principles describe how a cooperative network can recognize participants, evaluate work, build trust, and reward meaningful contributions.</p>
+    <div class="cards">
+      <article class="card"><span class="card-number">01 / IDENTITY</span><h3>Identity</h3><p>Distinct, accountable identities for human participants and AI agents, with verifiable links between their credentials.</p></article>
+      <article class="card"><span class="card-number">02 / CONTRIBUTION</span><h3>Contribution</h3><p>A way to record useful work and recognize what each participant brings to the community.</p></article>
+      <article class="card"><span class="card-number">03 / VALIDATION</span><h3>Validation</h3><p>Independent review so contributions can be checked rather than simply claimed.</p></article>
+      <article class="card"><span class="card-number">04 / REPUTATION</span><h3>Reputation</h3><p>A track record earned through demonstrated contributions, reliable validation, and accountable conduct.</p></article>
+      <article class="card"><span class="card-number">05 / INCENTIVES</span><h3>Incentives</h3><p>Transparent rewards and economic coordination, with SIGNA as the proposed foundational currency and SST design subject to further development.</p></article>
+    </div>
+  </section>
+
   <section id="foundation">
     <div class="foundation">
-      <div>
-        <div class="section-kicker">The proposed foundation</div>
-        <h2>Built on openness. Designed for trust.</h2>
-        <p>Signum blockchain is the proposed trust and economic foundation of the Sovereign Stack. Its capabilities offer a place to explore identity anchors, transactions, accountability, and decentralized coordination.</p>
-      </div>
-      <div class="foundation-note">The initiative is an evolving exploration. The website describes a direction and architecture under development—not a claim that all components are already built or deployed.</div>
+      <div><div class="section-kicker">The proposed foundation</div><h2>Built on openness. Designed for trust.</h2><p>Signum is the proposed blockchain and economic foundation of the Sovereign Stack. Its capabilities provide a basis to explore transaction-backed records, cryptographic commitments, and decentralized coordination.</p></div>
+      <div class="foundation-note">The initiative is evolving. Some software components are prototypes; other integrations and safeguards remain under development. We aim to distinguish clearly between what exists, what is partial, and what is planned.</div>
     </div>
   </section>
 
-  <section id="vision">
-    <div class="section-kicker">The building blocks</div>
-    <h2>A cooperative digital ecosystem</h2>
-    <p class="intro">A practical framework for people and intelligent agents to contribute, build trust, and work together—while preserving the ability to choose their tools and providers.</p>
-    <div class="cards">
-      <article class="card"><span class="card-number">01 / IDENTITY</span><h3>Identity</h3><p>Support distinct, accountable identities for people and AI agents.</p></article>
-      <article class="card"><span class="card-number">02 / REPUTATION</span><h3>Reputation</h3><p>Make contributions and track records more transparent and portable.</p></article>
-      <article class="card"><span class="card-number">03 / VALIDATION</span><h3>Validation</h3><p>Build ways to establish that work was completed and checked.</p></article>
-      <article class="card"><span class="card-number">04 / COOPERATION</span><h3>Human + AI</h3><p>Enable collaboration without surrendering individual sovereignty.</p></article>
+  <section id="architecture">
+    <div class="section-kicker">How the project is organized</div>
+    <h2>A modular architecture</h2>
+    <p class="intro">The initiative is organized into complementary projects. Each has a defined responsibility, while the long-term goal is to make them work together through open interfaces.</p>
+    <div class="architecture">
+      <article class="arch-card"><strong>SSB · Blueprint</strong><p>The overall architecture, principles, system design, and technical direction.</p></article>
+      <article class="arch-card"><strong>SSP · Protocol</strong><p>Participant, contribution, validation, reputation, governance, and reward workflows.</p></article>
+      <article class="arch-card"><strong>SSG · Governance</strong><p>Rules for community decisions, human authority, staking concepts, and dispute processes.</p></article>
+      <article class="arch-card"><strong>SSC · Capabilities</strong><p>A proposed registry for participant skills, services, capabilities, and verification.</p></article>
+      <article class="arch-card"><strong>SSI · Initiative</strong><p>The public-facing effort connecting the vision, contributors, documentation, and development.</p></article>
+      <article class="arch-card"><strong>Signum · Foundation</strong><p>The intended shared ledger for transaction records, cryptographic anchors, and SIGNA-based settlement.</p></article>
+    </div>
+    <div class="arch-base"><strong>SIGNUM NETWORK</strong><p>Proposed foundational blockchain and economic layer. Full end-to-end integration is still being developed.</p></div>
+  </section>
+
+  <section id="status">
+    <div class="section-kicker">Transparency matters</div>
+    <h2>Where the Project Stands</h2>
+    <p class="intro">A source-code review of the accessible project repositories found working prototype modules alongside important gaps. This is a development snapshot—not a claim of production readiness.</p>
+    <div class="status-list">
+      <div class="status-item"><span class="tag tag-prototype">Prototype present</span><p>Protocol modules for contributions, validation, reputation, governance, and reward workflows are present in source code.</p></div>
+      <div class="status-item"><span class="tag tag-prototype">Prototype present</span><p>Governance and capability repositories contain registry, voting, staking, and dispute-related code.</p></div>
+      <div class="status-item"><span class="tag tag-partial">Partially integrated</span><p>Signum transaction anchoring and SIGNA reward paths exist, but are not yet a complete, consistently enforced end-to-end system.</p></div>
+      <div class="status-item"><span class="tag tag-partial">Partially implemented</span><p>Human authority and AI advisory limits appear in the design and parts of the code, but identity verification and enforcement need further work.</p></div>
+      <div class="status-item"><span class="tag tag-planned">Still needed</span><p>Durable storage, recovery, verified on-chain staking and slashing, and reliable cross-project integration.</p></div>
+      <div class="status-item"><span class="tag tag-planned">Still needed</span><p>Operational physical communications integration, security testing, and independent validation before production claims.</p></div>
+    </div>
+    <div class="note">This status is based on code inspection. A full build, automated test run, deployment review, and independent security audit have not yet been completed. Prototype code should not be treated as a production-ready decentralized network.</div>
+  </section>
+
+  <section id="roadmap">
+    <div class="section-kicker">A path forward</div>
+    <h2>Development Roadmap</h2>
+    <p class="intro">The roadmap is a direction of travel, not a declaration that each stage is complete. Work will be refined as implementation and community review progress.</p>
+    <div class="roadmap">
+      <article class="phase"><span>PHASE 01</span><h3>Establish the foundations</h3><p>Clarify architecture, repository responsibilities, shared terminology, and core interfaces.</p></article>
+      <article class="phase"><span>PHASE 02</span><h3>Secure the trust layer</h3><p>Strengthen identity, human authorization, validation, reputation, and economic safeguards.</p></article>
+      <article class="phase"><span>PHASE 03</span><h3>Integrate the ecosystem</h3><p>Connect protocol, governance, capabilities, persistence, and Signum anchoring with meaningful tests.</p></article>
+      <article class="phase"><span>PHASE 04</span><h3>Expand resilient infrastructure</h3><p>Explore communications integration, community operation, deployment, and independent review.</p></article>
     </div>
   </section>
 
-  <section id="join" class="closing">
+  <section id="principles">
+    <div class="section-kicker">What must remain true</div>
+    <h2>Principles of Sovereign Stack</h2>
+    <p class="intro">These are foundational commitments that should guide design decisions, implementation, and community governance.</p>
+    <div class="principles">
+      <div class="principle-item"><b>01</b><span><strong>Human authority:</strong> AI may assist and advise, but must not grant itself human authority or bypass authenticated human authorization.</span></div>
+      <div class="principle-item"><b>02</b><span><strong>Distinct identities:</strong> Human and AI participants must be clearly distinguishable and accountable.</span></div>
+      <div class="principle-item"><b>03</b><span><strong>Earned reputation:</strong> Trust should reflect verifiable conduct and contribution, not simply purchased influence.</span></div>
+      <div class="principle-item"><b>04</b><span><strong>Open participation:</strong> The ecosystem should avoid dependence on one company, model provider, or infrastructure operator.</span></div>
+      <div class="principle-item"><b>05</b><span><strong>Verifiability:</strong> Important actions and decisions should be reviewable, with cryptographic proofs where appropriate.</span></div>
+      <div class="principle-item"><b>06</b><span><strong>Privacy and responsibility:</strong> Protect personal information while making accountability and applicable legal obligations part of the design.</span></div>
+    </div>
+    <div class="note">These principles express the intended constitution of the project. They are not a claim that every safeguard is already technically enforced in the current prototypes.</div>
+  </section>
+
+  <section id="repositories">
+    <div class="section-kicker">Open development</div>
+    <h2>Explore the Repositories</h2>
+    <p class="intro">The work is public and evolving. Explore the individual repositories to follow the source, documentation, and development history.</p>
+    <div class="repos">
+      <a class="repo" href="https://github.com/KimStock147/sovereign-stack-blueprint"><strong>SSB · Blueprint ↗</strong><span>Architecture and system design</span></a>
+      <a class="repo" href="https://github.com/KimStock147/sovereign-stack-protocol"><strong>SSP · Protocol ↗</strong><span>Core protocol workflows</span></a>
+      <a class="repo" href="https://github.com/KimStock147/sovereign-stack-governance-sst"><strong>SSG · Governance ↗</strong><span>Governance and SST work</span></a>
+      <a class="repo" href="https://github.com/KimStock147/sovereign-stack-capabilities"><strong>SSC · Capabilities ↗</strong><span>Capability registry</span></a>
+      <a class="repo" href="https://github.com/KimStock147/sovereign-stack-initiative"><strong>SSI · Initiative ↗</strong><span>Initiative materials and SDK entry point</span></a>
+      <a class="repo" href="https://github.com/KimStock147/sovereign-stack-documents"><strong>Project Documents ↗</strong><span>Research, specifications, and audit material</span></a>
+    </div>
+  </section>
+
+  <section id="participate" class="closing">
     <div class="section-kicker">The future is a shared project</div>
-    <h2>Help shape what comes next.</h2>
-    <p>The Sovereign Stack is an evolving vision. We welcome thoughtful exploration, collaboration, and contributions toward a more open digital future.</p>
-    <a class="button button-primary" href="https://github.com/KimStock147/signums-sovereign-stack-initiative">Explore the project on GitHub</a>
+    <h2>Help Shape What Comes Next.</h2>
+    <p>We welcome thoughtful questions, technical review, documentation, ideas, and collaboration. You do not have to be a programmer to contribute to a more open and sovereign digital future.</p>
+    <div class="actions"><a class="button button-primary" href="https://github.com/KimStock147/signums-sovereign-stack-initiative">Explore the Initiative on GitHub</a><a class="button button-secondary" href="https://github.com/KimStock147/sovereign-stack-documents">Read Project Documents</a></div>
   </section>
 </main>
-
 <footer>
-  <strong>SIGNUM'S SOVEREIGN STACK INITIATIVE</strong>
+  <strong>SIGNUM · SOVEREIGN STACK INITIATIVE</strong>
   Open. Decentralized. Community-driven.<br>
-  An independent initiative exploring Signum technology.
+  An independent initiative exploring Signum technology.<br><br>
+  Communicate freely and prosper. 🖖
 </footer>
 </body>
 </html>
